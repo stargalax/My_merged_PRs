@@ -99,7 +99,7 @@
 
 ## hitesh-kumar123/Smart-Rent-System
 
-⭐ 54 stars • JavaScript
+⭐ 55 stars • JavaScript
 
 -  [#176](https://github.com/hitesh-kumar123/Smart-Rent-System/pull/176) — changed location and linked linkedin to direct to the correct profile
 
