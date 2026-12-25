@@ -93,7 +93,7 @@
 
 ## daviddprtma/AgroDex
 
-⭐ 20 stars • TypeScript
+⭐ 19 stars • TypeScript
 
 -  [#141](https://github.com/daviddprtma/AgroDex/pull/141) — Landing page for new users
 
