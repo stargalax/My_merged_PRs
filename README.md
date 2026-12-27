@@ -117,7 +117,7 @@
 
 ## praveenscience/One-File-Tools
 
-⭐ 28 stars • HTML
+⭐ 29 stars • HTML
 
 -  [#706](https://github.com/praveenscience/One-File-Tools/pull/706) — New/xpath tester
 
